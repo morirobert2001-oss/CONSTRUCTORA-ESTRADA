@@ -1,0 +1,73 @@
+<!DOCTYPE html><html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Constructora Estrada</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #f4f4f4; }
+    header { background: #0d47a1; color: white; padding: 20px; text-align: center; }
+    nav { background: #1565c0; display: flex; justify-content: center; flex-wrap: wrap; }
+    nav a { color: white; padding: 15px 20px; text-decoration: none; }
+    nav a:hover { background: #0d47a1; }
+    .hero { background: url('https://images.unsplash.com/photo-1503387762-592deb58ef4e') no-repeat center/cover; color: white; padding: 100px 20px; text-align: center; }
+    .container { padding: 40px 20px; max-width: 1000px; margin: auto; }
+    .services, .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+    .card { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.2); text-align: center; }
+    .gallery img { width: 100%; border-radius: 10px; }
+    form { display: flex; flex-direction: column; gap: 10px; }
+    input, textarea { padding: 10px; border-radius: 5px; border: 1px solid #ccc; }
+    button { background: #0d47a1; color: white; padding: 10px; border: none; border-radius: 5px; cursor: pointer; }
+    button:hover { background: #1565c0; }
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: white;
+      padding: 15px;
+      border-radius: 50%;
+      text-decoration: none;
+      font-size: 20px;
+    }
+    footer { background: #0d47a1; color: white; text-align: center; padding: 15px; }
+  </style>
+</head>
+<body><header>
+  <h1>Constructora Estrada</h1>
+  <p>Electricidad, Plomería y Construcción General</p>
+</header><nav>
+  <a href="#inicio">Inicio</a>
+  <a href="#servicios">Servicios</a>
+  <a href="#galeria">Proyectos</a>
+  <a href="#contacto">Contacto</a>
+</nav><section class="hero" id="inicio">
+  <h2>Construimos tus ideas</h2>
+  <p>Profesionales en obras, instalaciones y mantenimiento</p>
+</section><section class="container" id="servicios">
+  <h2>Servicios</h2>
+  <div class="services">
+    <div class="card"><h3>Electricidad</h3><p>Instalaciones seguras.</p></div>
+    <div class="card"><h3>Plomería</h3><p>Sistemas hidráulicos.</p></div>
+    <div class="card"><h3>Construcción</h3><p>Obras y remodelaciones.</p></div>
+  </div>
+</section><section class="container" id="galeria">
+  <h2>Proyectos</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd">
+    <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625">
+    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
+  </div>
+</section><section class="container" id="contacto">
+  <h2>Contacto</h2>
+  <form>
+    <input type="text" placeholder="Nombre" required>
+    <input type="email" placeholder="Correo" required>
+    <textarea placeholder="Mensaje" required></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+</section><a class="whatsapp" href="https://wa.me/525551234567" target="_blank">💬</a>
+
+<footer>
+  <p>© 2026 Constructora Estrada</p>
+</footer></body>
+</html>
